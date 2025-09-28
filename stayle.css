@@ -1,0 +1,85 @@
+* {
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.imagem-logo {
+    width: 595.18px;
+    height: 500px;
+    margin-left: 121px;
+    margin-top: 126px;
+    display:inline-block;
+    
+}
+
+header {
+
+    margin: 47px 0 0 42px;
+
+}
+.link-header {
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 21px;
+    color: #17233D;
+    cursor: pointer;
+    margin-right: 32px;
+    text-align: center;
+    letter-spacing: 0.875;
+}
+
+.button-header{
+        background: #6FBF44;
+        border-radius: 6px;
+        width: 124px;
+        height: 51px;
+        border: 1px solid #4CB538;
+        width: 500;
+        font-size: 16px;
+        line-height: 24%;
+        color: #ffffff;
+        cursor: pointer;
+
+
+
+}
+
+section{
+    display:inline-block;
+    margin-left: 84.82px;
+    margin-top: 342px;
+    margin-bottom: 150px;
+}
+   
+
+h1{
+    font-weight: 700;
+    font-size: 62px;
+    line-height: 82px;
+    color: #161A49;
+    letter-spacing: 0.596154px;
+    margin-bottom: 47px;
+    width: 493px;
+}
+
+p{
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 33px;
+    color: #4B505A;
+    width: 493px;
+    margin-bottom: 55px;
+    
+}
+
+a{
+    font-weight: 500;
+    font-size: 18px;
+    line-height: 100%;
+    color: #6FBF44;
+    cursor: pointer;
+
+    
+}
